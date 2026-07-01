@@ -1,0 +1,1 @@
+LinkedIn Digest automatic workflow
