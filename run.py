@@ -15,10 +15,10 @@ def main():
 
     urls = build_linkedin_urls()
 
-#    run_actor(LINKEDIN_ACTOR, {
-#        "urls": urls,
-#        "count": JOB_COUNT
-#    })
+    run_actor(LINKEDIN_ACTOR, {
+        "urls": urls,
+        "count": JOB_COUNT
+    })
 
     f = open(LOCAL_FILE, "r", encoding="utf-8")
     raw=json.load(f)
