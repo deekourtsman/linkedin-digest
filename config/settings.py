@@ -37,5 +37,5 @@ SMTP_SUBJ = "LinkedIn Digest"
 LOCAL_FILE = "data/linkedin_raw.json"
 DEBUG = False 
 
-APIFY_TOKEN = "xxx"
-SMTP_PASSWORD = "xxx"
+#APIFY_TOKEN = "xxx"
+#SMTP_PASSWORD = "xxx"
