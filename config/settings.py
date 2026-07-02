@@ -26,7 +26,7 @@ BLOCK_KEYWORDS = [
 ]
 
 LINKEDIN_ACTOR = "curious_coder/linkedin-jobs-scraper"
-JOB_COUNT = 200
+JOB_COUNT = 550
 
 SMTP_HOST="smtp.gmail.com"
 SMTP_PORT=587
