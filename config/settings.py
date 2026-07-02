@@ -32,7 +32,7 @@ SMTP_HOST="smtp.gmail.com"
 SMTP_PORT=587
 SMTP_USER="deekourtsman@gmail.com"
 EMAIL_TO="deekourtsman@gmail.com"
-SMTP_SUBJ = "LinkedIn Digest"
+SMTP_SUBJ = "LinkedIn Music Jobs"
 
 LOCAL_FILE = "data/linkedin_raw.json"
 DEBUG = False 

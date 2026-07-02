@@ -1,7 +1,8 @@
 from html import escape
+from config.settings import SMTP_SUBJ
 
 def build_txt_digest(jobs):
-    lines = ["\n# LinkedIn Job Digest\n"]
+    lines = ["\n# " + SMTP_SUBJ + "\n"]
 
     for j in jobs:
         lines.append(f"""
@@ -22,7 +23,7 @@ def build_html_digest(jobs: list[dict]) -> str:
     <html>
     <body style="font-family:Arial,sans-serif;">
 
-    <h2>LinkedIn Jobs Digest</h2>
+    <h2>{SMTP_SUBJ}</h2>
 
     <p>
         Найдено вакансий: <b>{len(jobs)}</b>
