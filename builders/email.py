@@ -2,11 +2,12 @@
 import os
 import smtplib
 from email.message import EmailMessage
-from config.settings import SMTP_HOST, SMTP_PORT, SMTP_USER, EMAIL_TO, SMTP_SUBJ
+from config.settings import SMTP_HOST, SMTP_PORT, EMAIL_TO, SMTP_SUBJ
 
 def send_digest(html):
 
     SMTP_PASSWORD = os.environ["SMTP_PASSWORD"]
+    SMTP_USER = os.environ["SMTP_USER"]
     message = EmailMessage()
 
     message["Subject"] = SMTP_SUBJ
