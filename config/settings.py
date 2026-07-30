@@ -15,7 +15,7 @@ COUNTRIES_EU = [
 #    "United Kingdom"
 ]
 
-BLOCK_COMPANIES = ["Twine", "Crossing hurdles"]
+BLOCK_COMPANIES = ["Twine", "Crossing hurdles", "Mercor"]
 
 BLOCK_KEYWORDS = [
     "hr", "recruiter", "talent acquisition",
