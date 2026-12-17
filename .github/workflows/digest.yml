@@ -2,7 +2,7 @@ name: Daily Job Digest
 
 on:
   schedule:
-    - cron: "5 5 * * 3,5"
+    - cron: "5 5 * * 3"
 
   workflow_dispatch:
 
