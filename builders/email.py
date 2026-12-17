@@ -2,7 +2,7 @@
 import os
 import smtplib
 from email.message import EmailMessage
-from config.settings import SMTP_HOST, SMTP_PORT, SMTP_SUBJ
+from config.settings import SMTP_HOST, SMTP_PORT, SMTP_SUBJ, EMAIL_RECIPIENTS
 
 def send_digest(html):
 
@@ -12,7 +12,7 @@ def send_digest(html):
 
     message["Subject"] = SMTP_SUBJ
     message["From"] = SMTP_USER
-    message["To"] = SMTP_USER
+    message["To"] = ", ".join(EMAIL_RECIPIENTS)
 
     message.set_content(
         "Open this email in an HTML-compatible mail client."

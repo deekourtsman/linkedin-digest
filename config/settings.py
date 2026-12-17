@@ -32,5 +32,7 @@ SMTP_HOST="smtp.gmail.com"
 SMTP_PORT=587
 SMTP_SUBJ = "LinkedIn Music Jobs"
 
+EMAIL_RECIPIENTS = ["deekourtsman@gmail.com", "simeon.kurtsman@gmail.com"]
+
 LOCAL_FILE = "data/linkedin_raw.json"
 DEBUG = False 
